@@ -31,7 +31,7 @@ Uygulamalar konu notunun sonunda, bitmiş sayfanın ekran görüntüsüyle birli
 5. [[3.5 Kutu Modeli|3.5 Kutu Modeli]]
 6. [[3.6 Display ve Position|3.6 Display ve Position]]
 7. [[3.7 Flexbox|3.7 Flexbox]]
-8. [[3.8 CSS Grid'e Giriş|3.8 CSS Grid'e Giriş]]
+8. [[3.8 Grid|3.8 Grid]]
 9. [[3.9 Duyarlı Tasarım ve Medya Sorguları|3.9 Duyarlı Tasarım ve Medya Sorguları]]
 
 ## 4. Bootstrap
