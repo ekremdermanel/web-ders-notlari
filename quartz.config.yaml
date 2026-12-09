@@ -1,0 +1,11 @@
+# Quartz 5 ayarları. Varsayılanların üzerine yalnızca değişenler yazılır.
+extends: default
+configuration:
+  pageTitle: "Web Tabanlı Uygulama Geliştirme"
+  locale: tr-TR
+  baseUrl: ekremdermanel.github.io/web-ders-notlari
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
